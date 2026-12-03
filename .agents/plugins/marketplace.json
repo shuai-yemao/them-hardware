@@ -3,7 +3,7 @@
   "interface": { "displayName": "THEM Hardware" },
   "plugins": [{
     "name": "them-hardware",
-    "source": { "source": "url", "url": "https://github.com/shuai-yemao/them-hardware" },
+    "source": { "source": "local", "path": "." },
     "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
     "category": "Developer Tools"
   }]
