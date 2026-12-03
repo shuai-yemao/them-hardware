@@ -1,0 +1,15 @@
+{
+  "name": "them-hardware",
+  "owner": { "name": "TNSH" },
+  "metadata": { "description": "THEM Hardware — chip resources and hardware analysis Skills." },
+  "plugins": [{
+    "name": "mcu-workbench-hardware",
+    "source": ".",
+    "description": "THEM Hardware: chip resources, driver manuals, hardware solutions and schematic analysis.",
+    "version": "1.0.0",
+    "author": { "name": "TNSH" },
+    "repository": "https://github.com/shuai-yemao/them-hardware",
+    "license": "MIT",
+    "category": "Developer Tools"
+  }]
+}

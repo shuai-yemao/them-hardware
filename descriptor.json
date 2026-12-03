@@ -1,0 +1,7 @@
+{
+  "id": "mcu-workbench-hardware",
+  "version": "1.0.0",
+  "capabilities": [],
+  "dependencies": [],
+  "lifecycle": { "load": "load-hardware", "dispose": "dispose-hardware" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mcu-workbench-hardware",
+  "version": "1.0.0",
+  "private": false,
+  "description": "THEM Hardware: chip resources, driver manuals, hardware solutions and schematic analysis.",
+  "main": "index.js",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/shuai-yemao/them-hardware.git" },
+  "scripts": { "validate": "node scripts/validate.js" },
+  "engines": { "node": ">=18" }
+}

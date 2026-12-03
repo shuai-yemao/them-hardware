@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "plugin": "mcu-workbench-hardware",
+  "skills": [
+    { "id": "chip-driver-manual", "path": "skills/chip-driver-manual" },
+    { "id": "chip-resource-finder", "path": "skills/chip-resource-finder" },
+    { "id": "prd-to-hardware-solution", "path": "skills/prd-to-hardware-solution" },
+    { "id": "schematic-pinmap-analyzer", "path": "skills/schematic-pinmap-analyzer" },
+    { "id": "parsed-chip-datasheet", "path": "skills/parsed-chip-datasheet" }
+  ]
+}
