@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "plugin": "mcu-workbench-hardware",
+  "plugin": "them-hardware",
   "skills": [
     { "id": "chip-driver-manual", "path": "skills/chip-driver-manual" },
     { "id": "chip-resource-finder", "path": "skills/chip-resource-finder" },

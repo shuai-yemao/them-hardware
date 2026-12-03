@@ -3,7 +3,7 @@
   "owner": { "name": "TNSH" },
   "metadata": { "description": "THEM Hardware — chip resources and hardware analysis Skills." },
   "plugins": [{
-    "name": "mcu-workbench-hardware",
+    "name": "them-hardware",
     "source": ".",
     "description": "THEM Hardware: chip resources, driver manuals, hardware solutions and schematic analysis.",
     "version": "1.0.0",
