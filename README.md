@@ -13,3 +13,9 @@ THEM Hardware 管理嵌入式硬件资料、芯片驱动依据、硬件方案与
 安装：`codex plugin marketplace add shuai-yemao/them-hardware`，再安装 `them-hardware@them-hardware`。Cursor 可将仓库放入本地插件目录。Skill ID 与迁移前保持一致；各 Skill 的正文和随附资源原样保留。
 
 本仓库在 `develop` 分支建立；公开远端为 `shuai-yemao/them-hardware`。
+
+## Core Skill commands
+
+Cursor: /use-hardware-prd-to-hardware-solution, /use-hardware-schematic-pinmap-analyzer, /use-hardware-chip-resource-finder
+
+Codex: invoke $prd-to-hardware-solution, $schematic-pinmap-analyzer, $chip-resource-finder
