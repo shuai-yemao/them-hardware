@@ -1,6 +1,39 @@
 {
   "name": "them-hardware",
-  "version": "1.1.1",
-  "description": "THEM Hardware：芯片资料、驱动依据、硬件方案与原理图分析。",
-  "skills": "./skills/"
+  "version": "1.2.0",
+  "description": "THEM Hardware 从芯片手册和原理图提取引脚、电平与驱动约束。",
+  "author": {
+    "name": "TNSH"
+  },
+  "homepage": "https://github.com/shuai-yemao/them-hardware#readme",
+  "repository": "https://github.com/shuai-yemao/them-hardware",
+  "license": "MIT",
+  "keywords": [
+    "THEM",
+    "hardware",
+    "embedded",
+    "芯片选型",
+    "数据手册",
+    "原理图"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "THEM Hardware",
+    "developerName": "TNSH",
+    "websiteURL": "https://github.com/shuai-yemao/them-hardware",
+    "category": "Developer Tools",
+    "screenshots": [
+      "./assets/previews/hardware.png"
+    ],
+    "shortDescription": "从芯片手册和原理图提取引脚、电平与驱动约束。",
+    "longDescription": "按器件完整料号查找数据手册、勘误与 SDK，核对封装、引脚复用和总线时序。把原理图网络与驱动配置逐项对应，标出资料冲突、缺失页和仍需测量的电气条件。",
+    "defaultPrompt": [
+      "检查这张原理图的 I²C 连接，列出引脚、电源域、上拉和待确认项。",
+      "按芯片完整料号核对数据手册、勘误和 SDK 来源，注明版本。",
+      "从我提供的芯片手册提取复位时序和寄存器默认值，每项附页码。"
+    ],
+    "brandColor": "#EA6C13",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
 }
