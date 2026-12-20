@@ -1,11 +1,25 @@
 {
   "name": "them-hardware",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": false,
   "description": "THEM Hardware: chip resources, driver manuals, hardware solutions and schematic analysis.",
   "main": "index.js",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/shuai-yemao/them-hardware.git" },
-  "scripts": { "validate": "node scripts/validate.js" },
-  "engines": { "node": ">=18" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shuai-yemao/them-hardware.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "test": "jest --runInBand",
+    "validate:manifests": "node scripts/validate-manifests.js",
+    "validate:links": "node scripts/validate-links.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "js-yaml": "3.15.2"
+  }
 }
