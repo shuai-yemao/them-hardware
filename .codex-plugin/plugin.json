@@ -1,6 +1,6 @@
 {
   "name": "them-hardware",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "THEM Hardware：芯片资料、驱动依据、硬件方案与原理图分析。",
   "skills": "./skills/"
 }

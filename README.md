@@ -1,6 +1,6 @@
 # THEM Hardware
 
-**当前版本 1.1.0** · [自动发布与恢复](docs/release.md)
+**当前版本 1.1.1** · [自动发布与恢复](docs/release.md)
 
 THEM Hardware 管理嵌入式硬件资料、芯片驱动依据、硬件方案与原理图分析。插件 ID 为 `them-hardware`，包含 6 个 Skills。
 
