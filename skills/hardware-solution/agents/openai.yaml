@@ -1,4 +1,4 @@
 interface:
-  display_name: "Hardware Solution"
-  short_description: "Hardware architecture and schematic planning workflow"
-  default_prompt: "Use $hardware-solution to produce a complete embedded hardware design proposal for my product requirements."
+  display_name: "硬件方案设计"
+  short_description: "整理器件选型、电源树、原理图设计约束与验证计划。"
+  default_prompt: "使用 $hardware-solution 整理器件选型、电源树、原理图设计约束与验证计划，指出所需输入和待核实项。"
