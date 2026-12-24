@@ -1,6 +1,6 @@
 {
   "name": "them-hardware",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "THEM Hardware 从芯片手册和原理图提取引脚、电平与驱动约束。",
   "author": {
     "name": "TNSH"
